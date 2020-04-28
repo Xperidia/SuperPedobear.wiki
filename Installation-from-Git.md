@@ -1,6 +1,8 @@
 I don't recommend doing this unless you're a developer and you know what you're doing.
 
-If you just want to use Super Pedobear as it is, please consider using the [Steam Workshop](Installation-on-a-Dedicated-Server-(official)) instead.
+If you just want to use Super Pedobear as it is, please consider using the [Steam Workshop](Installation-on-a-Dedicated-Server-(official)#steam-workshop) instead.
+
+Please note that the third party bear model is not included in the Git repository and will be missing from your game/server.
 
 ***
 
@@ -64,4 +66,4 @@ _You can also use relative paths of course, this is just a simple example._
 
 Now you're ready to properly use and develop Super Pedobear from Git!
 
-Don't forget to do `git pull` to update your local repository.
+Don't forget to do `git pull` to get the latest commits on your local repository.
