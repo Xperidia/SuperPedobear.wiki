@@ -46,7 +46,7 @@ Unix/Linux example (change paths with where your stuff is):
 TARGET_PATH=/home/user/.steam/steamcmd/steamapps/common/GarrysModDS/garrysmod
 SOURCE_PATH=/home/user/Sources/SuperPedobear
 
-cd %TARGET_PATH%
+cd $TARGET_PATH
 
 mkdir gamemodes
 ln -s $SOURCE_PATH/gamemodes/superpedobear gamemodes/superpedobear
