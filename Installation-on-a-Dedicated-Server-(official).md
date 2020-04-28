@@ -18,6 +18,6 @@ You just need to add the "[Super Pebobear Gamemode Collection](https://steamcomm
 
 Please note that some maps on the Steam Workshop may require CSS or other Source games, so don't forget to mount Source games in your server. Here is the full guide on mounting content: https://wiki.facepunch.com/gmod/Mounting_Content_on_a_Dedicated_Server
 
-If your server is new and/or dedicated for Super Pebobear and doesn't have it's own Workshop collection. You can use directly the "[Xperidia's Servers Content: Super Pebobear](https://steamcommunity.com/workshop/filedetails/?id=1098362653)" with `+host_workshop_collection 1098362653`.
+If your server is new and/or dedicated for Super Pebobear and doesn't have it's own Workshop collection. You can use directly the "[Super Pebobear Server Content](https://steamcommunity.com/workshop/filedetails/?id=1098362653)" with `+host_workshop_collection 1098362653`.
 
-When you're ready you can just start your server with `+gamemode superpedobear` and any map (For example `+map spb_school`).
+When you're ready you can just start your server with `+gamemode superpedobear` _(or `+gamemode pedo` if you want to use the [proxy](https://github.com/VictorienXP/SuperPedobear-Proxy))_ and any map (For example `+map spb_school`).
