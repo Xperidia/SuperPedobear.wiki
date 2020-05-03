@@ -18,8 +18,8 @@ When it's done you can start setting up symlinks to your game/server(s) from the
 
 Windows example (change drive letters and paths with where your stuff is):
 ```batch
-set TARGET_DRIVE_LETTER=X
-set TARGET_PATH=%TARGET_DRIVE_LETTER%:\steamcmd\steamapps\common\GarrysModDS\garrysmod
+set TARGET_DRIVE_LETTER=X:
+set TARGET_PATH=%TARGET_DRIVE_LETTER%\steamcmd\steamapps\common\GarrysModDS\garrysmod
 set SOURCE_PATH=Y:\Sources\SuperPedobear
 
 %TARGET_DRIVE_LETTER%
