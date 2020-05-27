@@ -33,12 +33,6 @@ mklink maps\spb_school.bsp "%SOURCE_PATH%\maps\spb_school.bsp"
 mklink maps\spb_school.nav "%SOURCE_PATH%\maps\spb_school.nav"
 mkdir maps\thumb
 mklink maps\thumb\spb_school.png "%SOURCE_PATH%\maps\thumb\spb_school.png"
-
-mkdir materials
-mklink /D materials\superpedobear "%SOURCE_PATH%\materials\superpedobear"
-
-mkdir sound
-mklink /D sound\superpedobear "%SOURCE_PATH%\sound\superpedobear"
 ```
 
 Unix/Linux example (change paths with where your stuff is):
@@ -55,12 +49,6 @@ mkdir -p maps/thumb
 ln -s $SOURCE_PATH/maps/spb_school.bsp maps/spb_school.bsp
 ln -s $SOURCE_PATH/maps/spb_school.nav maps/spb_school.nav
 ln -s $SOURCE_PATH/maps/thumb/spb_school.png maps/thumb/spb_school.png
-
-mkdir materials
-ln -s $SOURCE_PATH/materials/superpedobear materials/superpedobear
-
-mkdir sound
-ln -s $SOURCE_PATH/sound/superpedobear sound/superpedobear sound/superpedobear
 ```
 _You can also use relative paths of course, this is just a simple example._
 
