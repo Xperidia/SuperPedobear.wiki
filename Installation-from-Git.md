@@ -6,12 +6,10 @@ Please note that the third party bear model is not included in the Git repositor
 
 ***
 
-Make sure that symlinks are enabled on your Git installation! It might not be enabled by default in GitHub Desktop or Git for Windows. So please make sure to have `symlinks = true` in the `[core]` section of `%USERPROFILE%\.gitconfig` and `C:\ProgramData\Git\config`.
-
-When you're ready you can clone Super Pedobear recursively in some appropriate folder on your computer:
+When you're ready you can clone Super Pedobear recursively and with [symbolic links support](https://github.com/git-for-windows/git/wiki/Symbolic-Links) (if you're on Windows) in some appropriate folder on your computer:
 
 ```sh
-git clone --recursive https://github.com/Xperidia/SuperPedobear.git
+git clone --recursive -c core.symlinks=true https://github.com/Xperidia/SuperPedobear.git
 ```
 
 When it's done you can start setting up symlinks to your game/server(s) from the `SuperPedobear` folder.
