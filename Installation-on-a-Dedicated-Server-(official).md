@@ -1,6 +1,6 @@
 I assume you already know how to host a Garry's Mod dedicated server.
 
-You can find the complete guide on Garry's Mod Wiki: https://wiki.facepunch.com/gmod/Hosting_A_Dedicated_Server
+You can find the complete guide on Garry's Mod Wiki: https://wiki.facepunch.com/gmod/Downloading_a_Dedicated_Server
 
 ***
 
